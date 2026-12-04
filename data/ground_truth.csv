@@ -1,0 +1,145 @@
+id,entity,split,difficulty
+A00-0,0,demo,registration
+A00-1,0,demo,legal suffix
+A00-2,0,demo,alias / missing identifiers
+C00,0,demo,external registration
+C00W,0,demo,independent external claim
+C00D,0,demo,copied conflicting claim
+C00M,0,demo,copied conflicting claim
+A01-0,1,demo,registration
+A01-1,1,demo,legal suffix
+A01-2,1,demo,alias / missing identifiers
+C01,1,demo,external registration
+C01W,1,demo,independent external claim
+A02-0,2,demo,registration
+A02-1,2,demo,legal suffix
+A02-2,2,demo,alias / missing identifiers
+C02,2,demo,external registration
+C02W,2,demo,independent external claim
+A03-0,3,demo,registration
+A03-1,3,demo,legal suffix
+A03-2,3,demo,alias / missing identifiers
+C03,3,demo,external registration
+C03W,3,demo,independent external claim
+A04-0,4,evaluation,registration
+A04-1,4,evaluation,legal suffix
+A04-2,4,evaluation,alias / missing identifiers
+C04,4,evaluation,external registration
+A05-0,5,evaluation,registration
+A05-1,5,evaluation,legal suffix
+A05-2,5,evaluation,alias / missing identifiers
+C05,5,evaluation,external registration
+A06-0,6,evaluation,registration
+A06-1,6,evaluation,legal suffix
+A06-2,6,evaluation,alias / missing identifiers
+C06,6,evaluation,external registration
+A07-0,7,evaluation,registration
+A07-1,7,evaluation,legal suffix
+A07-2,7,evaluation,alias / missing identifiers
+C07,7,evaluation,external registration
+A08-0,8,evaluation,registration
+A08-1,8,evaluation,legal suffix
+A08-2,8,evaluation,alias / missing identifiers
+C08,8,evaluation,external registration
+A09-0,9,evaluation,registration
+A09-1,9,evaluation,legal suffix
+A09-2,9,evaluation,alias / missing identifiers
+C09,9,evaluation,external registration
+A10-0,10,evaluation,registration
+A10-1,10,evaluation,legal suffix
+A10-2,10,evaluation,alias / missing identifiers
+C10,10,evaluation,external registration
+A11-0,11,evaluation,registration
+A11-1,11,evaluation,legal suffix
+A11-2,11,evaluation,alias / missing identifiers
+C11,11,evaluation,external registration
+A12-0,12,evaluation,registration
+A12-1,12,evaluation,legal suffix
+A12-2,12,evaluation,alias / missing identifiers
+C12,12,evaluation,external registration
+A13-0,13,evaluation,registration
+A13-1,13,evaluation,legal suffix
+A13-2,13,evaluation,alias / missing identifiers
+C13,13,evaluation,external registration
+A14-0,14,evaluation,registration
+A14-1,14,evaluation,legal suffix
+A14-2,14,evaluation,alias / missing identifiers
+C14,14,evaluation,external registration
+A15-0,15,evaluation,registration
+A15-1,15,evaluation,legal suffix
+A15-2,15,evaluation,alias / missing identifiers
+C15,15,evaluation,external registration
+A16-0,16,evaluation,registration
+A16-1,16,evaluation,legal suffix
+A16-2,16,evaluation,alias / missing identifiers
+C16,16,evaluation,external registration
+A17-0,17,evaluation,registration
+A17-1,17,evaluation,legal suffix
+A17-2,17,evaluation,alias / missing identifiers
+C17,17,evaluation,external registration
+A18-0,18,evaluation,registration
+A18-1,18,evaluation,legal suffix
+A18-2,18,evaluation,alias / missing identifiers
+C18,18,evaluation,external registration
+A19-0,19,evaluation,registration
+A19-1,19,evaluation,legal suffix
+A19-2,19,evaluation,alias / missing identifiers
+C19,19,evaluation,external registration
+A20-0,20,evaluation,registration
+A20-1,20,evaluation,legal suffix
+A20-2,20,evaluation,alias / missing identifiers
+C20,20,evaluation,external registration
+A21-0,21,evaluation,registration
+A21-1,21,evaluation,legal suffix
+A21-2,21,evaluation,alias / missing identifiers
+C21,21,evaluation,external registration
+A22-0,22,evaluation,registration
+A22-1,22,evaluation,legal suffix
+A22-2,22,evaluation,alias / missing identifiers
+C22,22,evaluation,external registration
+A23-0,23,evaluation,registration
+A23-1,23,evaluation,legal suffix
+A23-2,23,evaluation,alias / missing identifiers
+C23,23,evaluation,external registration
+A24-0,24,evaluation,registration
+A24-1,24,evaluation,legal suffix
+A24-2,24,evaluation,alias / missing identifiers
+C24,24,evaluation,external registration
+A25-0,25,evaluation,registration
+A25-1,25,evaluation,legal suffix
+A25-2,25,evaluation,alias / missing identifiers
+C25,25,evaluation,external registration
+A26-0,26,evaluation,registration
+A26-1,26,evaluation,legal suffix
+A26-2,26,evaluation,alias / missing identifiers
+C26,26,evaluation,external registration
+A27-0,27,evaluation,registration
+A27-1,27,evaluation,legal suffix
+A27-2,27,evaluation,alias / missing identifiers
+C27,27,evaluation,external registration
+A28-0,28,evaluation,registration
+A28-1,28,evaluation,legal suffix
+A28-2,28,evaluation,alias / missing identifiers
+C28,28,evaluation,external registration
+A29-0,29,evaluation,registration
+A29-1,29,evaluation,legal suffix
+A29-2,29,evaluation,alias / missing identifiers
+C29,29,evaluation,external registration
+A30-0,30,evaluation,registration
+A30-1,30,evaluation,legal suffix
+A30-2,30,evaluation,alias / missing identifiers
+C30,30,evaluation,external registration
+A31-0,31,evaluation,registration
+A31-1,31,evaluation,legal suffix
+A31-2,31,evaluation,alias / missing identifiers
+C31,31,evaluation,external registration
+A32-0,32,evaluation,registration
+A32-1,32,evaluation,legal suffix
+A32-2,32,evaluation,alias / missing identifiers
+C32,32,evaluation,external registration
+A33-0,33,evaluation,registration
+A33-1,33,evaluation,legal suffix
+A33-2,33,evaluation,alias / missing identifiers
+C33,33,evaluation,external registration
+C34,34,evaluation,external registration
+C35,35,evaluation,external registration

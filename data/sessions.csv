@@ -1,0 +1,36 @@
+id,account_ref,pages,category,terms,cart,event_date,seconds,ip,device,user_agent
+S00,A00-0,/products/LD-360,LiDAR,360° LiDAR module,added,2026-11-28,90,192.0.2.11,mobile,Synthetic Mobile
+S01,A01-0,/products/SR-10,Robotics sensors,Industrial proximity sensor,,2026-11-28,91,192.0.2.11,mobile,Synthetic Mobile
+S02,A02-0,/products/SV-20,Motion control,Digital servo motor,,2026-11-28,92,192.0.2.13,mobile,Synthetic Mobile
+S03,A03-0,/products/PLC-8,Industrial controllers,Compact industrial controller,,2026-11-28,93,192.0.2.14,mobile,Synthetic Mobile
+S04,A04-0,/products/FC-7,Flight controllers,Drone flight controller,,2026-11-28,94,192.0.2.15,mobile,Synthetic Mobile
+S05,A05-0,/products/GPS-8,GPS,Positioning module,,2026-11-28,95,192.0.2.16,mobile,Synthetic Mobile
+S06,A06-0,/products/DR-9,Drone components,Drone propulsion kit,,2026-11-28,96,192.0.2.17,mobile,Synthetic Mobile
+S07,A07-0,/products/PR-4,3D printing,Hardened printer nozzle,,2026-11-28,97,192.0.2.18,mobile,Synthetic Mobile
+S08,A08-0,/products/EL-6,Electronics,Power distribution board,,2026-11-28,98,192.0.2.19,mobile,Synthetic Mobile
+S09,A09-0,/products/MD-24,Motion control,24 V motor driver,,2026-11-28,99,192.0.2.20,mobile,Synthetic Mobile
+S10,A10-0,/products/MC-32,Microcontrollers,Embedded controller,,2026-11-28,100,192.0.2.21,mobile,Synthetic Mobile
+S11,A11-0,/products/LD-360,LiDAR,360° LiDAR module,,2026-11-28,101,192.0.2.22,mobile,Synthetic Mobile
+S12,A12-0,/products/SR-10,Robotics sensors,Industrial proximity sensor,,2026-11-28,102,192.0.2.23,mobile,Synthetic Mobile
+S13,A13-0,/products/SV-20,Motion control,Digital servo motor,,2026-11-28,103,192.0.2.24,mobile,Synthetic Mobile
+S14,A14-0,/products/PLC-8,Industrial controllers,Compact industrial controller,,2026-11-28,104,192.0.2.25,mobile,Synthetic Mobile
+S15,A15-0,/products/FC-7,Flight controllers,Drone flight controller,,2026-11-28,105,192.0.2.26,mobile,Synthetic Mobile
+S16,A16-0,/products/GPS-8,GPS,Positioning module,,2026-11-28,106,192.0.2.27,mobile,Synthetic Mobile
+S17,A17-0,/products/DR-9,Drone components,Drone propulsion kit,,2026-11-28,107,192.0.2.28,mobile,Synthetic Mobile
+S18,A18-0,/products/PR-4,3D printing,Hardened printer nozzle,,2026-11-28,108,192.0.2.29,mobile,Synthetic Mobile
+S19,A19-0,/products/EL-6,Electronics,Power distribution board,,2026-11-28,109,192.0.2.30,mobile,Synthetic Mobile
+S20,A20-0,/products/MD-24,Motion control,24 V motor driver,,2026-11-28,110,192.0.2.31,mobile,Synthetic Mobile
+S21,A21-0,/products/MC-32,Microcontrollers,Embedded controller,,2026-11-28,111,192.0.2.32,mobile,Synthetic Mobile
+S22,A22-0,/products/LD-360,LiDAR,360° LiDAR module,,2026-11-28,112,192.0.2.33,mobile,Synthetic Mobile
+S23,A23-0,/products/SR-10,Robotics sensors,Industrial proximity sensor,,2026-11-28,113,192.0.2.34,mobile,Synthetic Mobile
+S24,A24-0,/products/SV-20,Motion control,Digital servo motor,,2026-11-28,114,192.0.2.35,mobile,Synthetic Mobile
+S25,A25-0,/products/PLC-8,Industrial controllers,Compact industrial controller,,2026-11-28,115,192.0.2.36,mobile,Synthetic Mobile
+S26,A26-0,/products/FC-7,Flight controllers,Drone flight controller,,2026-11-28,116,192.0.2.37,mobile,Synthetic Mobile
+S27,A27-0,/products/GPS-8,GPS,Positioning module,,2026-11-28,117,192.0.2.38,mobile,Synthetic Mobile
+S28,A28-0,/products/DR-9,Drone components,Drone propulsion kit,,2026-11-28,118,192.0.2.39,mobile,Synthetic Mobile
+S29,A29-0,/products/PR-4,3D printing,Hardened printer nozzle,,2026-11-28,119,192.0.2.40,mobile,Synthetic Mobile
+S30,A30-0,/products/EL-6,Electronics,Power distribution board,,2026-11-28,120,192.0.2.41,mobile,Synthetic Mobile
+S31,A31-0,/products/MD-24,Motion control,24 V motor driver,,2026-11-28,121,192.0.2.42,mobile,Synthetic Mobile
+S32,A32-0,/products/MC-32,Microcontrollers,Embedded controller,,2026-11-28,122,192.0.2.43,mobile,Synthetic Mobile
+S33,A33-0,/products/LD-360,LiDAR,360° LiDAR module,,2026-11-28,123,192.0.2.44,mobile,Synthetic Mobile
+S-ANON,,/products/FC-7,Flight controllers,,,2026-11-29,73,192.0.2.11,desktop,Synthetic Desktop

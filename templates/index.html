@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIZEN Intelligence · {{ page|title }}</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+{% set nav=[('overview','Overview','◫'),('accounts','Account briefs','◎'),('graph','Knowledge graph','◇'),('audit','Resolution audit','✓'),('data','Data ingestion','▤'),('territory','Territory','⊞'),('privacy','Data privacy','◈')] %}
+{% macro csrf() %}<input type="hidden" name="csrf" value="{{ session.csrf }}">{% endmacro %}
+{% macro pill(value) %}<span class="pill {{ value|lower|replace(' ','-') }}">{{ value }}</span>{% endmacro %}
+{% macro table(rows) %}
+{% if rows %}<div class="table-scroll"><table><thead><tr>{% for key in rows[0] %}<th>{{ key|replace('_',' ') }}</th>{% endfor %}</tr></thead><tbody>{% for r in rows %}<tr>{% for value in r.values() %}<td>{{ value or 'Unknown' }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% else %}<p class="muted">No records available.</p>{% endif %}
+{% endmacro %}
+<aside class="sidebar">
+<a class="brand" href="/"><span class="logo">R</span><span>RIZEN<small>INTELLIGENCE</small></span></a>
+<nav aria-label="Workspace">{% for path,title,icon in nav %}
+<a href="/{{ path }}" {% if page==path %}aria-current="page"{% endif %}><span aria-hidden="true">{{ icon }}</span>{{ title }}</a>
+{% endfor %}</nav>
+<div class="sidebar-foot"><span class="dot"></span> Synthetic workspace</div>
+</aside>
+<main>
+<header class="top"><span>Customer intelligence</span><span class="env"><span class="dot"></span> Local demo</span></header>
+<div class="content">
+{% if error %}<div role="alert" class="notice error">{{ error }}</div>{% endif %}
+{% if notice %}<div role="status" class="notice">{{ notice }}</div>{% endif %}
+
+{% if page=='overview' %}
+<h1>Customer intelligence overview</h1>
+<p class="intro">Find an account, trace the evidence, and prepare for your next customer meeting.</p>
+<form class="search hero" action="/accounts"><label for="overview-q">Find a customer</label><div><input id="overview-q" name="q" placeholder="Try Vayu Robotics, a GSTIN, a domain or a phone number" required><button>Search accounts</button></div></form>
+<section class="metrics" aria-label="Workspace metrics">
+{% for label,value in [('Source records', inputs.accounts + inputs.orders + inputs.sessions + inputs.company_records + inputs.external_signals),('Resolved accounts',account_count),('Graph entities',node_count),('Relationships',edge_count)] %}
+<div class="metric"><span>{{ label }}</span><strong>{{ value }}</strong></div>{% endfor %}
+</section>
+<div class="columns">
+<section class="card"><div class="section-head"><h2>Resolution results</h2><a href="/audit">Open audit →</a></div>
+{% for state,count in counts.items() %}<div class="row"><a href="/audit?state={{ state }}">{{ pill(state) }}</a><strong>{{ count }}</strong></div>{% endfor %}
+<p class="muted">Latest source observation {{ latest }}</p></section>
+<section class="card"><div class="section-head"><h2>Synthetic benchmark</h2><a href="/audit#benchmark">View results →</a></div>
+{% for label,value in [('Match recall',report.cluster.recall),('Precision',report.cluster.precision),('False-merge rate',report.cluster.false_merge_rate)] %}
+<div class="row"><span>{{ label }}</span><strong>{{ '%.1f%%'|format(value*100) }}</strong></div>{% endfor %}
+<p class="muted">{{ report.labelled_records }} labelled records outside the curated demo split</p></section>
+</div>
+<section class="card"><h2>Explore the demo</h2><div class="quick"><a href="/accounts?account=K:A00-0"><strong>Vayu Robotics</strong><span>Meeting brief and conflicting industry evidence</span></a><a href="/audit?pair=A00-0%7CA01-0"><strong>Shared office, different businesses</strong><span>Inspect the rejected identity match</span></a><a href="/graph"><strong>Customer graph</strong><span>Follow purchases, browsing and external sources</span></a></div></section>
+
+{% elif page=='accounts' %}
+<h1>Account briefs</h1><p class="intro">Prepare for a meeting with purchase history, recent activity and the evidence behind each suggestion.</p>
+<form class="search"><label for="q">Search accounts</label><div><input id="q" name="q" value="{{ query }}" placeholder="Company, alias, GSTIN, domain or phone"><button>Search</button></div></form>
+{% if query %}<p class="muted">{{ results|length }} candidate{{ 's' if results|length != 1 }} · {{ '%.2f'|format(latency) }} ms server search</p>
+{% if results|length > 1 %}<section class="card"><h2>Select an account</h2>{% for id,name in results %}<a class="row" href="{{ url_for('index',page='accounts',q=query,account=id) }}"><span>{{ name }}</span>→</a>{% endfor %}</section>
+{% elif not results %}<p class="card">No matching accounts. Check the spelling or try a company alias, phone, or GSTIN.</p>{% endif %}{% endif %}
+{% if item %}
+<article class="card brief">
+<div class="section-head"><div><h2>{{ item.name }}</h2><p class="muted">Last observed {{ item.updated }}</p></div><a href="/graph?account={{ key }}">View graph →</a></div>
+<div class="brief-metrics"><div><span>Historical value</span><strong>{{ item.total|money }}</strong></div><div><span>Latest purchase</span><strong>{{ item.orders[0].order_date if item.orders else 'Unknown' }}</strong></div><div><span>Merge evidence</span><strong>{{ (item.confidence|string + '/100') if item.confidence is not none else 'Single record' }}</strong></div></div>
+<div class="pitch"><div>{{ pill(item.recommendation.strength) }} <span class="muted">Inferred sales action</span></div><h3>{{ item.recommendation.title }}</h3><p>{{ item.recommendation.action }}</p>{% if item.recommendation.uncertainty %}<p class="muted">{{ item.recommendation.uncertainty }}</p>{% endif %}
+{% if item.recommendation.evidence %}<details><summary>Inspect recommendation evidence</summary>{% for source,id,day,excerpt in item.recommendation.evidence %}<p><strong>{{ source }} · {{ id }}</strong><br>{{ excerpt }} <span class="muted">({{ day }})</span></p>{% endfor %}</details>{% endif %}</div>
+<details open><summary>Industry and corroboration</summary>
+{% for claim in item.claims %}<div class="fact"><strong>{{ claim.value }}</strong> {{ pill(claim.status) }}<p>{{ '%.2f'|format(claim.weight) }} heuristic weight · {{ claim.independent }} independent origin(s)</p>
+<details><summary>Source evidence</summary>{% for r in claim.sources %}<p><strong>{{ r.source }} · {{ r.id }}</strong> <span class="muted">{{ sources.get(r.source, ('External claim',''))[0] }}</span><br>{{ r.excerpt or 'No excerpt' }}<br><span class="muted">Origin {{ r.origin or 'Unknown' }} · Observed {{ r.observed or 'Unknown' }} · Last verified {{ r.verified or 'Unknown' }} · Source weight {{ r.reliability }}</span></p>{% endfor %}</details></div>{% else %}<p>Unknown</p>{% endfor %}</details>
+<details><summary>Aliases, contacts and locations</summary><p><strong>Aliases</strong> {{ item.aliases|join(' · ') or 'Unknown' }}</p>
+{% for role,address,pin in item.locations %}<p><strong>{{ role }}</strong> {{ address }} · {{ pin or 'Unknown PIN' }}</p>{% else %}<p>Locations unknown.</p>{% endfor %}
+{% for name,email,phone in item.contacts %}<p>{{ name }} · {{ email }} · {{ phone }}</p>{% else %}<p>Contacts unknown.</p>{% endfor %}</details>
+<details><summary>Purchase history · {{ item.orders|length }} orders</summary>
+{% for product,count in item.products %}<p>{{ product }} · {{ count }} units</p>{% endfor %}
+{% for r in item.orders %}<p><strong>{{ r.id }}</strong> · {{ r.order_date }} · {{ r.sku }} · {{ r.total|float|money }}</p>{% else %}<p>No order evidence.</p>{% endfor %}</details>
+<details><summary>Browsing activity · {{ item.sessions|length }} linked sessions</summary>{% for r in item.sessions %}<p><strong>{{ r.category or 'Unknown' }}</strong> · {{ r.id }} · {{ r.event_date or 'Unknown' }} · {{ r.terms or 'No recorded search' }} {% if r.cart %}· Cart {{ r.cart }}{% endif %}</p>{% else %}<p>No linked browsing evidence.</p>{% endfor %}</details>
+<details><summary>Externally evidenced projects</summary>{% for r in item.signals %}<div class="fact"><strong>{{ r.project }}</strong> {{ pill(r.freshness) }}
+<p>{{ r.excerpt }}<br><span class="muted">{{ r.source }} · {{ r.id }} · {{ r.kind }} · Origin {{ r.origin or 'Unknown' }} · Occurred {{ r.event_date }} · Observed {{ r.observed }} · Last verified {{ r.verified }} · Weight {{ r.reliability }}</span></p></div>{% else %}<p>Unknown</p>{% endfor %}</details>
+<details><summary>Conflicts and missing evidence</summary>{% for reason in item.conflicts %}<p>{{ reason }}</p>{% endfor %}{% if item.missing %}<p>Unknown · {{ item.missing|join(', ') }}</p>{% endif %}{% if not item.missing and not item.conflicts %}<p>No additional gaps detected in the brief fields.</p>{% endif %}</details>
+</article>
+{% elif not query %}<section class="card"><h2>Demo accounts</h2><div class="quick"><a href="?account=K:A00-0">Vayu Robotics →</a><a href="?account=K:A02-0">Saarthi Drones →</a></div></section>{% endif %}
+
+{% elif page=='graph' %}
+<h1>Knowledge graph</h1><p class="intro">Trace an account back to its purchases, sessions and source records.</p>
+<form class="search"><label for="account">Account</label><div><select id="account" name="account">{% for id,name in choices %}<option value="{{ id }}" {% if id==key %}selected{% endif %}>{{ name }} · {{ id }}</option>{% endfor %}</select><button>Explore</button></div></form>
+{% if key %}<section class="card graph-card"><div class="section-head"><h2>{{ item.name }}</h2><a href="/accounts?account={{ key }}">Open brief →</a></div>
+<div class="graph-controls"><label>Entity type <select id="entity-filter" aria-label="Filter entity type"><option value="">All entities</option></select></label><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="reset-graph">Reset view</button></div>
+<p class="muted">Drag to pan. Select an entity to inspect its relationships. Dashed amber indicates possible matches and dashed red indicates contradictions.</p>
+<div class="graph-scroll"><svg id="network" role="group" aria-label="Interactive account graph" viewBox="0 0 1000 580"></svg></div>
+<div id="legend" class="legend"></div><label for="node-picker">Inspect entity</label><select id="node-picker"></select><div id="node-detail" aria-live="polite"></div>
+<script type="application/json" id="graph-data">{{ graph_data|tojson }}</script><script src="{{ url_for('static',filename='graph.js') }}" defer></script>
+</section>{% else %}<p class="card">No accounts available. Load a synthetic sample first.</p>{% endif %}
+
+{% elif page=='audit' %}
+<h1>Resolution audit</h1><p class="intro">Review the attributes, conflicts and evidence scores behind candidate matches.</p>
+<div class="chips"><a href="/audit">All decisions</a>{% for s,c in counts.items() %}<a href="?state={{ s }}" {% if state==s %}aria-current="true"{% endif %}>{{ s }} · {{ c }}</a>{% endfor %}</div>
+{% if selected %}{% set a,b,d=selected %}<section class="card" id="decision"><div class="section-head"><h2>{{ a }} and {{ b }}</h2>{{ pill(d.status) }}</div>
+<p><strong>{{ d.score }}/100 heuristic evidence score.</strong> {{ d.reason }}</p><p>Contributions {% for key,value in d.signals.items() %}{{ key|replace('_',' ') }} (+{{ value }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+<p>Missing attributes · {{ d.missing|join(', ') or 'None' }}</p>{% for c in d.conflicts %}<p class="error-text">{{ c }}</p>{% endfor %}
+<div class="columns compare">{% for r in raw %}<dl>{% for k,v in r.items() %}<dt>{{ k|replace('_',' ') }}</dt><dd>{{ v or 'Unknown' }}</dd>{% endfor %}</dl>{% endfor %}</div></section>{% endif %}
+<section class="card"><div class="section-head"><h2>Candidate decisions</h2><a href="?state=Rejected&pair=A00-0%7CA01-0#decision">Shared IP example →</a></div>
+<div class="table-scroll"><table><thead><tr><th>Records</th><th>Decision</th><th>Score</th><th>Explanation</th></tr></thead><tbody>{% for a,b,d in entries %}
+<tr><td><a href="{{ url_for('index',page='audit',state=state,offset=offset,pair=a+'|'+b) }}#decision">{{ a }} / {{ b }}</a></td><td>{{ pill(d.status) }}</td><td>{{ d.score }}</td><td>{{ d.reason }}</td></tr>{% else %}<tr><td colspan="4">No candidate decisions for this filter.</td></tr>{% endfor %}</tbody></table></div>
+<div class="section-head pagination">{% if offset %}<a href="?state={{ state }}&offset={{ [offset-40,0]|max }}">← Previous</a>{% endif %}{% if has_next %}<a href="?state={{ state }}&offset={{ offset+40 }}">Next →</a>{% endif %}</div></section>
+<section class="card"><h2>Unlinked browsing</h2><p>{{ unresolved|join(', ') or 'None' }}{% if unresolved %} · Insufficient evidence. Shared IP contributes zero identity weight.{% endif %}</p></section>
+<section class="card" id="benchmark"><h2>Synthetic benchmark</h2><p class="muted">Separate evaluation split · {{ report.labelled_records }} records · bundled sample, independent of working-copy edits</p>
+{{ table([{'evaluation':'Final clusters','TP':report.cluster.tp,'FP':report.cluster.fp,'FN':report.cluster.fn,'TN':report.cluster.tn,'recall':'%.1f%%'|format(report.cluster.recall*100),'precision':'%.1f%%'|format(report.cluster.precision*100),'F1':'%.1f%%'|format(report.cluster.f1*100),'false merge rate':'%.1f%%'|format(report.cluster.false_merge_rate*100)}, {'evaluation':'Pair decisions','TP':report.direct.tp,'FP':report.direct.fp,'FN':report.direct.fn,'TN':report.direct.tn,'recall':'%.1f%%'|format(report.direct.recall*100),'precision':'%.1f%%'|format(report.direct.precision*100),'F1':'%.1f%%'|format(report.direct.f1*100),'false merge rate':'%.1f%%'|format(report.direct.false_merge_rate*100)}]) }}
+<p>Recall = TP/(TP+FN). Precision = TP/(TP+FP). False-merge rate = FP/(TP+FP). F1 = 2TP/(2TP+FP+FN).</p><details><summary>Inspect benchmark failures</summary>{{ table(report.failures) }}</details>
+<details><summary>Evidence weights</summary><p>{% for key,value in weights.items() %}{{ key|replace('_',' ') }} ({{ value }}){% if not loop.last %} · {% endif %}{% endfor %}</p></details></section>
+
+{% elif page=='data' %}
+<h1>Data ingestion</h1><p class="intro">Inspect synthetic inputs, upload a compatible CSV or rerun identity resolution.</p>
+<div class="columns"><section class="card"><h2>Working dataset</h2>{% for t,c in inputs.items() %}<div class="row"><a href="?table={{ t }}">{{ t|replace('_',' ') }}</a><strong>{{ c }}</strong></div>{% endfor %}
+<form method="post" class="actions">{{ csrf() }}<button name="action" value="resolve">Run resolution</button></form>
+<form method="post" class="actions">{{ csrf() }}<label class="check"><input name="confirm" type="checkbox" required> Replace working changes with the bundled synthetic sample.</label><button class="secondary" name="action" value="sample">Load sample</button></form></section>
+<section class="card"><h2>Upload synthetic records</h2><p class="muted">Use a bundled CSV as a template. Existing IDs in the selected table are updated.</p>
+<form method="post" enctype="multipart/form-data" class="stack">{{ csrf() }}<label>Table <select name="table">{% for t in choices %}<option value="{{ t }}">{{ t|replace('_',' ') }}</option>{% endfor %}</select></label><label>CSV file <input name="csv" type="file" accept=".csv,text/csv" required></label><label class="check"><input name="confirm" type="checkbox" required> This file contains synthetic records only.</label><button name="action" value="upload">Validate and resolve</button></form></section></div>
+<section class="card"><h2>{{ table|replace('_',' ')|title }} preview</h2><p class="muted">First 12 records. Personal fields are masked.</p>
+{% if rows %}<div class="table-scroll"><table><thead><tr>{% for k in rows[0] %}<th>{{ k|replace('_',' ') }}</th>{% endfor %}</tr></thead><tbody>{% for r in rows %}<tr>{% for v in r.values() %}<td>{{ v or '—' }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% else %}<p>No records.</p>{% endif %}
+<details><summary>Missing values by column</summary>{% for k,v in missing.items() %}<div class="row"><span>{{ k }}</span><strong>{{ v }}</strong></div>{% endfor %}</details></section>
+<section class="card"><h2>Source selection</h2>{% for source, details in sources.items() %}<div class="row"><span><strong>{{ source }}</strong><br><small>{{ details[1] }}</small></span><span>{{ source_counts.get(source,0) }}</span></div>{% endfor %}</section>
+
+{% elif page=='territory' %}
+<h1>Territory intelligence</h1><p class="intro">Find accounts by city, PIN or PIN range, industry or product category. Rank results by historical order value or purchase recency.</p>
+<form class="search"><label for="q">Territory or segment</label><div><input id="q" name="q" value="{{ query }}" placeholder="Bengaluru, 560000-560100, or LiDAR"><select name="rank" aria-label="Rank accounts"><option value="value">Order value</option><option value="recency" {% if rank=="recency" %}selected{% endif %}>Recency</option></select><button>Find accounts</button></div></form>
+{% if query %}<section class="card"><h2>{{ results|length }} matching accounts</h2>{% for key,item in results %}<div class="row"><a href="/accounts?account={{ key }}">{{ item.name }}</a><span>{{ item.total|money }} · {{ item.orders[0].order_date if item.orders else 'No orders' }}</span></div>{% else %}<p>Try a city, six-digit PIN, or a range with a hyphen.</p>{% endfor %}</section>{% endif %}
+
+{% elif page=='privacy' %}
+<h1>Data privacy</h1><p class="intro">Locate and clear personal fields from the synthetic working dataset, then rebuild affected views.</p>
+<section class="card"><h2>Locate a synthetic contact</h2><form class="search" method="post">{{ csrf() }}<label for="person">Exact name, email or phone</label><div><input id="person" name="person" autocomplete="off" required><button name="action" value="locate">Find records</button></div></form>
+{% if matches %}<p>Matching record IDs · {{ matches|join(', ') }}</p><form method="post" class="stack">{{ csrf() }}<label class="check"><input type="checkbox" name="confirm" required> Clear matching contact fields and linked session identifiers.</label><button class="danger" name="action" value="delete">Delete personal fields</button></form>
+{% elif request.form.get('action')=='locate' %}<p role="status">No matching record.</p>{% endif %}
+<p class="muted">The downloadable synthetic fixtures remain available for repeatable demos. This control applies to the working copy.</p></section>
+{% endif %}
+<footer>RIZEN · Synthetic demonstration · Reference date {{ as_of }}</footer>
+</div>
+</main>
+</body>
+</html>

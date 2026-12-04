@@ -1,0 +1,12 @@
+id,product_name,category,hsn
+MD-24,24 V motor driver,Motion control,850440
+MC-32,Embedded controller,Microcontrollers,854231
+LD-360,360° LiDAR module,LiDAR,901580
+SR-10,Industrial proximity sensor,Robotics sensors,903180
+SV-20,Digital servo motor,Motion control,850110
+PLC-8,Compact industrial controller,Industrial controllers,853710
+FC-7,Drone flight controller,Flight controllers,853710
+GPS-8,Positioning module,GPS,852691
+DR-9,Drone propulsion kit,Drone components,850110
+PR-4,Hardened printer nozzle,3D printing,847790
+EL-6,Power distribution board,Electronics,853710

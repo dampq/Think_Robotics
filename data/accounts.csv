@@ -1,0 +1,103 @@
+id,typed_name,contact,email,email_domain,phone,gstin,billing_address,shipping_address,pin,source,observed
+A00-0,Vayu Robotics Pvt Ltd,Demo Contact 1.1,synthetic-0-0@vayu-group.example,vayu-group.example,0000000000,29ZZZZZ0000Z1ZZ,"Unit 10, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A00-1,Vayu Robotics Private Limited,Demo Contact 1.2,synthetic-0-1@vayu-group.example,vayu-group.example,0000000000,,"Unit 10, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A00-2,Vayu Robo,Demo Contact 1.3,synthetic-0-2@gmail.com,gmail.com,0000000000,,"Unit 10, Pioneer Industrial Estate, Bengaluru","Dock 1, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A01-0,Vayu Robotic Systems Pvt Ltd,Demo Contact 2.1,synthetic-1-0@vayu-group.example,vayu-group.example,0000000001,29ZZZZZ0001Z1ZZ,"Unit 11, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A01-1,Vayu Robotic Systems Private Limited,Demo Contact 2.2,synthetic-1-1@vayu-group.example,vayu-group.example,0000000001,,"Unit 11, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A01-2,VAYU ROBOTIC SYSTEMS,Demo Contact 2.3,synthetic-1-2@gmail.com,gmail.com,0000000001,,"Unit 11, Pioneer Industrial Estate, Bengaluru","Dock 2, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A02-0,Saarthi Drones Pvt Ltd,Demo Contact 3.1,synthetic-2-0@firm2.example,firm2.example,0000000002,29ZZZZZ0002Z1ZZ,"Unit 12, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A02-1,Saarthi Drones Private Limited,Demo Contact 3.2,synthetic-2-1@firm2.example,firm2.example,0000000002,,"Unit 12, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A02-2,Sarathi Drones,Demo Contact 3.3,synthetic-2-2@gmail.com,gmail.com,0000000002,,"Unit 12, Pioneer Industrial Estate, Hyderabad","Dock 3, Meridian Logistics Park, Hyderabad",500059,Field sales,2026-11-21
+A03-0,Arka Printworks Ltd,Demo Contact 4.1,synthetic-3-0@firm3.example,firm3.example,0000000003,29ZZZZZ0003Z1ZZ,"Unit 13, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A03-1,Arka Printworks Limited,Demo Contact 4.2,synthetic-3-1@firm3.example,firm3.example,0000000003,,"Unit 13, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A03-2,ARKA PRINTWORKS,Demo Contact 4.3,synthetic-3-2@gmail.com,gmail.com,0000000003,,"Unit 13, Pioneer Industrial Estate, Bengaluru","Dock 4, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A04-0,Navika Motion Pvt Ltd,Demo Contact 5.1,synthetic-4-0@firm4.example,firm4.example,0000000004,29ZZZZZ0004Z1ZZ,"Unit 14, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A04-1,Navika Motion Private Limited,Demo Contact 5.2,synthetic-4-1@firm4.example,firm4.example,0000000004,,"Unit 14, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A04-2,NAVIKA MOTION,Demo Contact 5.3,synthetic-4-2@gmail.com,gmail.com,,,"Unit 14, Pioneer Industrial Estate, Pune","Dock 5, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A05-0,Kaveri Controls Pvt Ltd,Demo Contact 6.1,synthetic-5-0@firm5.example,firm5.example,0000000005,29ZZZZZ0005Z1ZZ,"Unit 15, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A05-1,Kaveri Controls Private Limited,Demo Contact 6.2,synthetic-5-1@firm5.example,firm5.example,0000000005,,"Unit 15, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A05-2,Kavrei Controls,Demo Contact 6.3,synthetic-5-2@gmail.com,gmail.com,0000000005,,"Unit 15, Pioneer Industrial Estate, Hyderabad","Dock 6, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A06-0,Aster Forge Pvt Ltd,Demo Contact 7.1,synthetic-6-0@firm6.example,firm6.example,0000000006,29ZZZZZ0006Z1ZZ,"Unit 16, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A06-1,Aster Forge Private Limited,Demo Contact 7.2,synthetic-6-1@firm6.example,firm6.example,0000000006,,"Unit 16, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A06-2,Aster Lab,Demo Contact 7.3,synthetic-6-2@gmail.com,gmail.com,,,,,,Field sales,2026-11-21
+A07-0,Reva Circuits Pvt Ltd,Demo Contact 8.1,synthetic-7-0@firm7.example,firm7.example,0000000007,29ZZZZZ0007Z1ZZ,"Unit 17, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A07-1,Reva Circuits Private Limited,Demo Contact 8.2,synthetic-7-1@firm7.example,firm7.example,0000000007,,"Unit 17, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A07-2,REVA CIRCUITS,Demo Contact 8.3,synthetic-7-2@gmail.com,gmail.com,0000000007,,"Unit 17, Pioneer Industrial Estate, Pune","Dock 8, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A08-0,Vyoma Sensors Pvt Ltd,Demo Contact 9.1,synthetic-8-0@firm8.example,firm8.example,0000000008,29ZZZZZ0008Z1ZZ,"Unit 18, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A08-1,Vyoma Sensors Private Limited,Demo Contact 9.2,synthetic-8-1@firm8.example,firm8.example,0000000008,,"Unit 18, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A08-2,VYOMA SENSORS,Demo Contact 9.3,synthetic-8-2@gmail.com,gmail.com,0000000008,,"Unit 18, Pioneer Industrial Estate, Hyderabad","Dock 9, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A09-0,Neela Automation Pvt Ltd,Demo Contact 10.1,synthetic-9-0@firm9.example,firm9.example,0000000009,29ZZZZZ0009Z1ZZ,"Unit 19, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A09-1,Neela Automation Private Limited,Demo Contact 10.2,synthetic-9-1@firm9.example,firm9.example,0000000009,,"Unit 19, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A09-2,NEELA AUTOMATION,Demo Contact 10.3,synthetic-9-2@gmail.com,gmail.com,,,"Unit 19, Pioneer Industrial Estate, Bengaluru","Dock 10, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A10-0,Indra Drives Pvt Ltd,Demo Contact 11.1,synthetic-10-0@firm10.example,firm10.example,0000000010,29ZZZZZ0010Z1ZZ,"Unit 20, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A10-1,Indra Drives Private Limited,Demo Contact 11.2,synthetic-10-1@firm10.example,firm10.example,0000000010,,"Unit 20, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A10-2,INDRA DRIVES,Demo Contact 11.3,synthetic-10-2@gmail.com,gmail.com,0000000010,,"Unit 20, Pioneer Industrial Estate, Pune","Dock 11, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A11-0,Mitra Fabrication Pvt Ltd,Demo Contact 12.1,synthetic-11-0@firm11.example,firm11.example,0000000011,29ZZZZZ0011Z1ZZ,"Unit 21, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A11-1,Mitra Fabrication Private Limited,Demo Contact 12.2,synthetic-11-1@firm11.example,firm11.example,0000000011,,"Unit 21, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A11-2,MITRA FABRICATION,Demo Contact 12.3,synthetic-11-2@gmail.com,gmail.com,0000000011,,"Unit 21, Pioneer Industrial Estate, Hyderabad","Dock 12, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A12-0,Uday Robotics Pvt Ltd,Demo Contact 13.1,synthetic-12-0@firm12.example,firm12.example,0000000012,29ZZZZZ0012Z1ZZ,"Unit 22, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A12-1,Uday Robotics Private Limited,Demo Contact 13.2,synthetic-12-1@firm12.example,firm12.example,0000000012,,"Unit 22, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A12-2,UDAY ROBOTICS,Demo Contact 13.3,synthetic-12-2@gmail.com,gmail.com,0000000012,,"Unit 22, Pioneer Industrial Estate, Bengaluru","Dock 13, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A13-0,Tarang Labs Pvt Ltd,Demo Contact 14.1,synthetic-13-0@firm13.example,firm13.example,0000000013,29ZZZZZ0013Z1ZZ,"Unit 23, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A13-1,Tarang Labs Private Limited,Demo Contact 14.2,synthetic-13-1@firm13.example,firm13.example,0000000013,,"Unit 23, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A13-2,TARANG LABS,Demo Contact 14.3,synthetic-13-2@gmail.com,gmail.com,0000000013,,"Unit 23, Pioneer Industrial Estate, Pune","Dock 14, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A14-0,Nila Makers Pvt Ltd,Demo Contact 15.1,synthetic-14-0@firm14.example,firm14.example,0000000014,29ZZZZZ0014Z1ZZ,"Unit 24, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A14-1,Nila Makers Private Limited,Demo Contact 15.2,synthetic-14-1@firm14.example,firm14.example,0000000014,,"Unit 24, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A14-2,NILA MAKERS,Demo Contact 15.3,synthetic-14-2@gmail.com,gmail.com,,,"Unit 24, Pioneer Industrial Estate, Hyderabad","Dock 15, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A15-0,Aroha Systems Pvt Ltd,Demo Contact 16.1,synthetic-15-0@firm15.example,firm15.example,0000000015,29ZZZZZ0015Z1ZZ,"Unit 25, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A15-1,Aroha Systems Private Limited,Demo Contact 16.2,synthetic-15-1@firm15.example,firm15.example,0000000015,,"Unit 25, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A15-2,Aroha Lab,Demo Contact 16.3,synthetic-15-2@gmail.com,gmail.com,,,,,,Field sales,2026-11-21
+A16-0,Bela Precision Pvt Ltd,Demo Contact 17.1,synthetic-16-0@firm16.example,firm16.example,0000000016,29ZZZZZ0016Z1ZZ,"Unit 26, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A16-1,Bela Precision Private Limited,Demo Contact 17.2,synthetic-16-1@firm16.example,firm16.example,0000000016,,"Unit 26, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A16-2,BELA PRECISION,Demo Contact 17.3,synthetic-16-2@gmail.com,gmail.com,0000000016,,"Unit 26, Pioneer Industrial Estate, Pune","Dock 17, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A17-0,Sutra Industrial Pvt Ltd,Demo Contact 18.1,synthetic-17-0@firm17.example,firm17.example,0000000017,29ZZZZZ0017Z1ZZ,"Unit 27, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A17-1,Sutra Industrial Private Limited,Demo Contact 18.2,synthetic-17-1@firm17.example,firm17.example,0000000017,,"Unit 27, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A17-2,SUTRA INDUSTRIAL,Demo Contact 18.3,synthetic-17-2@gmail.com,gmail.com,0000000017,,"Unit 27, Pioneer Industrial Estate, Hyderabad","Dock 18, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A18-0,Nava Electronics Pvt Ltd,Demo Contact 19.1,synthetic-18-0@firm18.example,firm18.example,0000000018,29ZZZZZ0018Z1ZZ,"Unit 28, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A18-1,Nava Electronics Private Limited,Demo Contact 19.2,synthetic-18-1@firm18.example,firm18.example,0000000018,,"Unit 28, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A18-2,NAVA ELECTRONICS,Demo Contact 19.3,synthetic-18-2@gmail.com,gmail.com,0000000018,,"Unit 28, Pioneer Industrial Estate, Bengaluru","Dock 19, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A19-0,Gati Instruments Pvt Ltd,Demo Contact 20.1,synthetic-19-0@firm19.example,firm19.example,0000000019,29ZZZZZ0019Z1ZZ,"Unit 29, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A19-1,Gati Instruments Private Limited,Demo Contact 20.2,synthetic-19-1@firm19.example,firm19.example,0000000019,,"Unit 29, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A19-2,GATI INSTRUMENTS,Demo Contact 20.3,synthetic-19-2@gmail.com,gmail.com,,,"Unit 29, Pioneer Industrial Estate, Pune","Dock 20, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A20-0,Ahan Dynamics Pvt Ltd,Demo Contact 21.1,synthetic-20-0@firm20.example,firm20.example,0000000020,29ZZZZZ0020Z1ZZ,"Unit 30, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A20-1,Ahan Dynamics Private Limited,Demo Contact 21.2,synthetic-20-1@firm20.example,firm20.example,0000000020,,"Unit 30, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A20-2,AHAN DYNAMICS,Demo Contact 21.3,synthetic-20-2@gmail.com,gmail.com,0000000020,,"Unit 30, Pioneer Industrial Estate, Hyderabad","Dock 21, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A21-0,Veda Prototyping Pvt Ltd,Demo Contact 22.1,synthetic-21-0@firm21.example,firm21.example,0000000021,29ZZZZZ0021Z1ZZ,"Unit 31, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A21-1,Veda Prototyping Private Limited,Demo Contact 22.2,synthetic-21-1@firm21.example,firm21.example,0000000021,,"Unit 31, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A21-2,VEDA PROTOTYPING,Demo Contact 22.3,synthetic-21-2@gmail.com,gmail.com,0000000021,,"Unit 31, Pioneer Industrial Estate, Bengaluru","Dock 22, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A22-0,Setu Controls Pvt Ltd,Demo Contact 23.1,synthetic-22-0@firm22.example,firm22.example,0000000022,29ZZZZZ0022Z1ZZ,"Unit 32, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A22-1,Setu Controls Private Limited,Demo Contact 23.2,synthetic-22-1@firm22.example,firm22.example,0000000022,,"Unit 32, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A22-2,SETU CONTROLS,Demo Contact 23.3,synthetic-22-2@gmail.com,gmail.com,0000000022,,"Unit 32, Pioneer Industrial Estate, Pune","Dock 23, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A23-0,Ojas Mobility Pvt Ltd,Demo Contact 24.1,synthetic-23-0@firm23.example,firm23.example,0000000023,29ZZZZZ0023Z1ZZ,"Unit 33, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A23-1,Ojas Mobility Private Limited,Demo Contact 24.2,synthetic-23-1@firm23.example,firm23.example,0000000023,,"Unit 33, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A23-2,OJAS MOBILITY,Demo Contact 24.3,synthetic-23-2@gmail.com,gmail.com,0000000023,,"Unit 33, Pioneer Industrial Estate, Hyderabad","Dock 24, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A24-0,Yukti Devices Pvt Ltd,Demo Contact 25.1,synthetic-24-0@firm24.example,firm24.example,0000000024,29ZZZZZ0024Z1ZZ,"Unit 34, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A24-1,Yukti Devices Private Limited,Demo Contact 25.2,synthetic-24-1@firm24.example,firm24.example,0000000024,,"Unit 34, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A24-2,Yukti Lab,Demo Contact 25.3,synthetic-24-2@gmail.com,gmail.com,,,,,,Field sales,2026-11-21
+A25-0,Dhara Automation Pvt Ltd,Demo Contact 26.1,synthetic-25-0@firm25.example,firm25.example,0000000025,29ZZZZZ0025Z1ZZ,"Unit 35, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A25-1,Dhara Automation Private Limited,Demo Contact 26.2,synthetic-25-1@firm25.example,firm25.example,0000000025,,"Unit 35, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A25-2,DHARA AUTOMATION,Demo Contact 26.3,synthetic-25-2@gmail.com,gmail.com,0000000025,,"Unit 35, Pioneer Industrial Estate, Pune","Dock 26, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A26-0,Parva Robotics Pvt Ltd,Demo Contact 27.1,synthetic-26-0@firm26.example,firm26.example,0000000026,29ZZZZZ0026Z1ZZ,"Unit 36, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A26-1,Parva Robotics Private Limited,Demo Contact 27.2,synthetic-26-1@firm26.example,firm26.example,0000000026,,"Unit 36, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A26-2,PARVA ROBOTICS,Demo Contact 27.3,synthetic-26-2@gmail.com,gmail.com,0000000026,,"Unit 36, Pioneer Industrial Estate, Hyderabad","Dock 27, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A27-0,Ira Components Pvt Ltd,Demo Contact 28.1,synthetic-27-0@firm27.example,firm27.example,0000000027,29ZZZZZ0027Z1ZZ,"Unit 37, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A27-1,Ira Components Private Limited,Demo Contact 28.2,synthetic-27-1@firm27.example,firm27.example,0000000027,,"Unit 37, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A27-2,IRA COMPONENTS,Demo Contact 28.3,synthetic-27-2@gmail.com,gmail.com,0000000027,,"Unit 37, Pioneer Industrial Estate, Bengaluru","Dock 28, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A28-0,Nirva Sensors Pvt Ltd,Demo Contact 29.1,synthetic-28-0@firm28.example,firm28.example,0000000028,29ZZZZZ0028Z1ZZ,"Unit 38, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A28-1,Nirva Sensors Private Limited,Demo Contact 29.2,synthetic-28-1@firm28.example,firm28.example,0000000028,,"Unit 38, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A28-2,NIRVA SENSORS,Demo Contact 29.3,synthetic-28-2@gmail.com,gmail.com,0000000028,,"Unit 38, Pioneer Industrial Estate, Pune","Dock 29, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A29-0,Ritu Printworks Pvt Ltd,Demo Contact 30.1,synthetic-29-0@firm29.example,firm29.example,0000000029,29ZZZZZ0029Z1ZZ,"Unit 39, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A29-1,Ritu Printworks Private Limited,Demo Contact 30.2,synthetic-29-1@firm29.example,firm29.example,0000000029,,"Unit 39, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A29-2,RITU PRINTWORKS,Demo Contact 30.3,synthetic-29-2@gmail.com,gmail.com,,,"Unit 39, Pioneer Industrial Estate, Hyderabad","Dock 30, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A30-0,Tara Vision Pvt Ltd,Demo Contact 31.1,synthetic-30-0@firm30.example,firm30.example,0000000030,29ZZZZZ0030Z1ZZ,"Unit 40, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A30-1,Tara Vision Private Limited,Demo Contact 31.2,synthetic-30-1@firm30.example,firm30.example,0000000030,,"Unit 40, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A30-2,TARA VISION,Demo Contact 31.3,synthetic-30-2@gmail.com,gmail.com,0000000030,,"Unit 40, Pioneer Industrial Estate, Bengaluru","Dock 31, Meridian Logistics Park, Bengaluru",560058,Field sales,2026-11-21
+A31-0,Ambar Avionics Pvt Ltd,Demo Contact 32.1,synthetic-31-0@firm31.example,firm31.example,0000000031,29ZZZZZ0031Z1ZZ,"Unit 41, Pioneer Industrial Estate, Pune",,411026,Checkout,2026-11-21
+A31-1,Ambar Avionics Private Limited,Demo Contact 32.2,synthetic-31-1@firm31.example,firm31.example,0000000031,,"Unit 41, Pioneer Industrial Estate, Pune",,411026,Field sales,2026-11-21
+A31-2,AMBAR AVIONICS,Demo Contact 32.3,synthetic-31-2@gmail.com,gmail.com,0000000031,,"Unit 41, Pioneer Industrial Estate, Pune","Dock 32, Meridian Logistics Park, Pune",411026,Field sales,2026-11-21
+A32-0,Vistara Mechanisms Pvt Ltd,Demo Contact 33.1,synthetic-32-0@firm32.example,firm32.example,0000000032,29ZZZZZ0032Z1ZZ,"Unit 42, Pioneer Industrial Estate, Hyderabad",,500055,Checkout,2026-11-21
+A32-1,Vistara Mechanisms Private Limited,Demo Contact 33.2,synthetic-32-1@firm32.example,firm32.example,0000000032,,"Unit 42, Pioneer Industrial Estate, Hyderabad",,500055,Field sales,2026-11-21
+A32-2,VISTARA MECHANISMS,Demo Contact 33.3,synthetic-32-2@gmail.com,gmail.com,0000000032,,"Unit 42, Pioneer Industrial Estate, Hyderabad","Dock 33, Meridian Logistics Park, Hyderabad",500055,Field sales,2026-11-21
+A33-0,Kosha Electronics Pvt Ltd,Demo Contact 34.1,synthetic-33-0@firm33.example,firm33.example,0000000033,29ZZZZZ0033Z1ZZ,"Unit 43, Pioneer Industrial Estate, Bengaluru",,560058,Checkout,2026-11-21
+A33-1,Kosha Electronics Private Limited,Demo Contact 34.2,synthetic-33-1@firm33.example,firm33.example,0000000033,,"Unit 43, Pioneer Industrial Estate, Bengaluru",,560058,Field sales,2026-11-21
+A33-2,Kosha Lab,Demo Contact 34.3,synthetic-33-2@gmail.com,gmail.com,,,,,,Field sales,2026-11-21

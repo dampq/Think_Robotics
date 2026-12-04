@@ -1,0 +1,140 @@
+{
+  "split": "evaluation",
+  "labelled_records": 122,
+  "cluster": {
+    "tp": 153,
+    "fp": 0,
+    "fn": 27,
+    "tn": 7201,
+    "precision": 1.0,
+    "recall": 0.85,
+    "f1": 0.918918918918919,
+    "false_merge_rate": 0.0,
+    "false_positive_rate": 0.0
+  },
+  "direct": {
+    "tp": 153,
+    "fp": 0,
+    "fn": 27,
+    "tn": 7201,
+    "precision": 1.0,
+    "recall": 0.85,
+    "f1": 0.918918918918919,
+    "false_merge_rate": 0.0,
+    "false_positive_rate": 0.0
+  },
+  "failures": [
+    {
+      "left": "A04-0",
+      "right": "A04-2",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    },
+    {
+      "left": "A04-1",
+      "right": "A04-2",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    },
+    {
+      "left": "A04-2",
+      "right": "C04",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    },
+    {
+      "left": "A06-0",
+      "right": "A06-2",
+      "expected": "same",
+      "explanation": "No shared candidate evidence."
+    },
+    {
+      "left": "A06-1",
+      "right": "A06-2",
+      "expected": "same",
+      "explanation": "No shared candidate evidence."
+    },
+    {
+      "left": "A06-2",
+      "right": "C06",
+      "expected": "same",
+      "explanation": "No shared candidate evidence."
+    },
+    {
+      "left": "A09-0",
+      "right": "A09-2",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    },
+    {
+      "left": "A09-1",
+      "right": "A09-2",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    },
+    {
+      "left": "A09-2",
+      "right": "C09",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    },
+    {
+      "left": "A14-0",
+      "right": "A14-2",
+      "expected": "same",
+      "explanation": "Verify independent identity evidence before merging."
+    }
+  ],
+  "demo": {
+    "split": "demo",
+    "labelled_records": 22,
+    "cluster": {
+      "tp": 47,
+      "fp": 0,
+      "fn": 4,
+      "tn": 180,
+      "precision": 1.0,
+      "recall": 0.9215686274509803,
+      "f1": 0.9591836734693877,
+      "false_merge_rate": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "direct": {
+      "tp": 47,
+      "fp": 0,
+      "fn": 4,
+      "tn": 180,
+      "precision": 1.0,
+      "recall": 0.9215686274509803,
+      "f1": 0.9591836734693877,
+      "false_merge_rate": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "failures": [
+      {
+        "left": "A02-0",
+        "right": "A02-2",
+        "expected": "same",
+        "explanation": "Verify independent identity evidence before merging."
+      },
+      {
+        "left": "A02-1",
+        "right": "A02-2",
+        "expected": "same",
+        "explanation": "Verify independent identity evidence before merging."
+      },
+      {
+        "left": "A02-2",
+        "right": "C02",
+        "expected": "same",
+        "explanation": "At least one cross-cluster record pair lacks sufficient consistent evidence."
+      },
+      {
+        "left": "A02-2",
+        "right": "C02W",
+        "expected": "same",
+        "explanation": "At least one cross-cluster record pair lacks sufficient consistent evidence."
+      }
+    ]
+  }
+}
